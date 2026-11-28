@@ -108,7 +108,7 @@ const PROJECTS = [
     summary: 'A live-music discovery and ticketing platform connecting fans with upcoming concerts and their favorite artists.',
     role: 'UX/UI Designer',
     tools: 'Figma',
-    image: 'assets/uxui/pulsestage/pulsestage.png',
+    image: 'assets/uxui/pulsestage/pulsestage-web.png',
     sections: [
       {
         title: 'Overview',
@@ -348,14 +348,14 @@ const PROJECTS = [
   },
   {
     slug: 'daggerfall', name: 'CASTLE DAGGERFALL', cat: 'level', catLabel: 'LEVEL DESIGN', status: 'ready',
-    summary: 'A solo-designed castle and dungeon environment in the Wrothgarian Mountains.',
+    summary: 'A solo-designed castle in Daggerfall City.',
     role: 'Level Designer, Environment Designer',
     tools: 'Unity',
     image: 'assets/level/shed.png',
     sections: [
       {
         title: 'Overview',
-        body: 'A fantasy environment inspired by The Elder Scrolls II: Daggerfall, set in the Wrothgarian Mountains. The project focuses on architectural composition, environmental storytelling, and the use of clutter and spatial layout to create an immersive location.'
+        body: ''
       },
       {
         title: 'Design Intent',
@@ -1535,8 +1535,8 @@ filterButtons.forEach(btn => {
 (function () {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-  const MIN_WAIT = 3000;      // ms between rounds  <-- tweak
-  const MAX_WAIT = 6000;
+  const MIN_WAIT = 4000;      // ms between rounds  <-- tweak
+  const MAX_WAIT = 8000;
   const MAX_LETTERS = 12;     //                    <-- tweak
   const MAX_DOTS = 8;         // dots glitched per round (1 to this)  <-- tweak
   const MIN_LENGTH = 200;     // ms a letter/dot glitches (shortest)  <-- tweak
