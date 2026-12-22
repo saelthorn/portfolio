@@ -168,7 +168,7 @@ const PROJECTS = [
     ]
   },
   {
-    slug: 'terratide', name: 'TERRATIDE', cat: 'uxui', catLabel: 'UX/UI', status: 'ready',
+    slug: 'terratide', name: 'TERRATIDE', cat: 'uxui', catLabel: 'UX/UI', status: 'in-dev',
     summary: 'An e-commerce website concept for browsing and purchasing bicycles.',
     role: 'UX/UI Designer',
     tools: 'Figma',
@@ -347,7 +347,7 @@ const PROJECTS = [
     ]
   },
   {
-    slug: 'daggerfall', name: 'CASTLE DAGGERFALL', cat: 'level', catLabel: 'LEVEL DESIGN', status: 'ready',
+    slug: 'daggerfall', name: 'CASTLE DAGGERFALL', cat: 'level', catLabel: 'LEVEL DESIGN', status: 'in-dev',
     summary: 'A solo-designed castle in Daggerfall City.',
     role: 'Level Designer, Environment Designer',
     tools: 'Unity',
